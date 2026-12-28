@@ -1,0 +1,23 @@
+{
+  "checked_at": "Noch nicht geprüft",
+  "stores": [
+    {
+      "name": "REWE",
+      "url": "https://www.rewe.de/marktseite/preetz/561254/rewe-markt-hufenweg-24/",
+      "status": "error",
+      "error": "Automatische Prüfung noch nicht gestartet."
+    },
+    {
+      "name": "EDEKA",
+      "url": "https://www.edeka.de/maerkte/211264/angebote/",
+      "status": "error",
+      "error": "Automatische Prüfung noch nicht gestartet."
+    },
+    {
+      "name": "Netto",
+      "url": "https://www.netto-online.de/filialen/preetz/kieler-str-31/7146",
+      "status": "error",
+      "error": "Automatische Prüfung noch nicht gestartet."
+    }
+  ]
+}
